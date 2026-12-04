@@ -5,7 +5,7 @@ CMP6202 Artificial Intelligence and Machine Learning - Individual Project
 A regression project predicting a powerlifter's competition total (`TotalKg`) from information known before a meet: sex, age, bodyweight and equipment. A baseline, Linear Regression, Decision Tree and Random Forest are compared using 5-fold cross-validation, tuned with GridSearchCV, and evaluated once on a held-out test set. The tuned Random Forest performed best (test MAE 75 kg, R2 0.66).
 
 ## Files
-
+- Dataset zip file
 - `Coursework.ipynb`: full annotated notebook (cleaning, EDA, modelling, evaluation)
 - Report (.docx): the written report
 
