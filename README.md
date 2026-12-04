@@ -7,7 +7,7 @@ A regression project predicting a powerlifter's competition total (`TotalKg`) fr
 ## Files
 - Dataset zip file
 - `Coursework.ipynb`: full annotated notebook (cleaning, EDA, modelling, evaluation)
-- Report (.docx): the written report
+- CMP6202 Individual Report Template 2026-27.: the written report
 
 ## Dataset
 
