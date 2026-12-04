@@ -20,7 +20,7 @@ This page uses data from the OpenPowerlifting project, https://www.openpowerlift
 
 ## How to run
 
-1. Download `openpowerlifting.csv` from the Kaggle link above.
+1. Download `openpowerlifting.csv` from the github (will be provided with the colab)
 2. Open `Coursework.ipynb` in Google Colab (File > Upload notebook).
 3. Upload the CSV to your Google Drive and set `DATA_PATH` to its folder, or upload it to the Colab Files panel and set `DATA_PATH = "/content/"`.
 4. Run all cells in order (Runtime > Run all). Hyperparameter tuning takes a few minutes.
